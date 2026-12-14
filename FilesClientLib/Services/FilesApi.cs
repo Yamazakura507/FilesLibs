@@ -1,4 +1,4 @@
-using IKP.Client.Api;
+﻿using IKP.Client.Api;
 using IKP.Client.Files.Models.Responses;
 using System.Net.Http.Headers;
 
