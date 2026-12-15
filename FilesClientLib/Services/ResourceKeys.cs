@@ -41,6 +41,6 @@
         /// </summary>
         /// <param name="name">The name of the template.</param>
         /// <returns>The key of the resource.</returns>
-        public static string HrReport(string name) => $"{HrClient}/Resources/Reports/{name}.frx";
+        public static string HrReport(string name) => $"{HrClient}/Reports/{name}.frx";
     }
 }
